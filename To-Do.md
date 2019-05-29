@@ -1,3 +1,3 @@
 - sone2phon
 - realtime signal input roughness example
-- split objects from 'psycho'
+- fix iso226b
