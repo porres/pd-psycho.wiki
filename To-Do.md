@@ -1,3 +1,3 @@
-- sone2phon
+- distance bug for pure tones?
 - fix iso226b
 - loudness in sharpness~?
